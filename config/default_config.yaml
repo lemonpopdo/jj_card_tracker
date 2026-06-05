@@ -1,0 +1,96 @@
+ai_engine:
+  batch_size: 1
+  confidence_threshold: 0.6
+  device: cpu
+  inference_timeout: 3.0
+  model_paths:
+    farmer_down: models/farmer_down.ckpt
+    farmer_up: models/farmer_up.ckpt
+    landlord: models/landlord.ckpt
+card_tracker:
+  max_history_games: 50
+  save_game_records: true
+  show_played_history: true
+  show_player_counts: true
+  show_remaining_cards: true
+logging:
+  backup_count: 5
+  console_output: true
+  file_path: logs/jj_tracker.log
+  level: INFO
+  max_file_size_mb: 10
+performance:
+  cpu_limit_percent: 15
+  memory_limit_mb: 500
+  monitoring_interval: 5
+screen_reader:
+  capture_interval: 0.5
+  card_regions:
+    card_count_left:
+    - 125
+    - 248
+    - 50
+    - 38
+    card_count_right:
+    - 1127
+    - 249
+    - 48
+    - 36
+    landlord_icon:
+    - 967
+    - 223
+    - 134
+    - 235
+    played_area_bottom:
+    - 516
+    - 370
+    - 283
+    - 178
+    played_area_left:
+    - 322
+    - 255
+    - 276
+    - 142
+    played_area_right:
+    - 712
+    - 252
+    - 279
+    - 144
+    player_hand:
+    - 69
+    - 579
+    - 1179
+    - 239
+    three_cards:
+    - 530
+    - 64
+    - 187
+    - 42
+  image_processing:
+    brightness_adjustment: 0
+    contrast_adjustment: 1.0
+    resize_factor: 1.0
+  recognition_threshold: 0.8
+  reference_resolution:
+  - 1314
+  - 824
+  window_title: JJ斗地主
+storage:
+  backup_enabled: true
+  backup_interval_hours: 24
+  database_path: data/game_records.db
+ui:
+  display:
+    font_family: Microsoft YaHei
+    font_size: 12
+    theme: default
+  hotkeys:
+    manual_input: F2
+    reset_game: F3
+    toggle_window: F1
+  window:
+    always_on_top: true
+    draggable: true
+    height: 600
+    opacity: 0.9
+    width: 400
